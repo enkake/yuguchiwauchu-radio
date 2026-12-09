@@ -13,7 +13,7 @@ contributors:
   - name: "須藤玲央奈"
   - name: "衣斐誠"
   - name: "長瀨敦史"
-audio_length: 13394962
+audio_length: 13395047
 audio_type: "audio/mpeg"
 audio_duration: "00:24:47"
 ---
