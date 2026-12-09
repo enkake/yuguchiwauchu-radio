@@ -13,9 +13,9 @@ contributors:
   - name: "須藤玲央奈"
   - name: "衣斐誠"
   - name: "長瀨敦史"
-audio_length: 13394962
+audio_length: 13395047
 audio_type: "audio/mpeg"
-audio_duration: "00:24:47"
+audio_duration: "00:00:00"
 ---
 
 創業メンバー4人が初回配信で、温泉検索サービス『Yuumies』の立ち上げ背景とビジョンを語ります。
