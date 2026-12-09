@@ -144,25 +144,23 @@ git push origin main
 
 ## GitHub Actions の設定
 
-### Personal Access Token (PAT) の設定（必須）
+### ワークフローの権限の設定（必須）
 
-音声メタデータの自動更新PRを作成するために、Personal Access Token の設定が必要です：
+音声メタデータの自動更新PRは、GitHub Actions が標準で発行する `GITHUB_TOKEN` で作成します。Personal Access Token（`GH_PAT`）の設定は不要です。
 
-1. **GitHub で Personal Access Token を作成**
-   - GitHub の Settings > Developer settings > Personal access tokens > Tokens (classic)
-   - "Generate new token" をクリック
-   - 以下のスコープを選択:
-     - `repo` (すべてのリポジトリ権限)
-   - トークンをコピー（この画面を離れると二度と表示されません）
-   
-2. **リポジトリに Secret を追加**
-   - リポジトリの Settings > Secrets and variables > Actions
-   - "New repository secret" をクリック
-   - Name: `GH_PAT`
-   - Secret: コピーしたトークンを貼り付け
-   - "Add secret" をクリック
+`GITHUB_TOKEN` でPRを作成できるように、以下の設定を有効にしてください：
+
+1. **Organization の設定**（リポジトリが Organization に属する場合。先にこちらを有効にしないと、リポジトリ側で選択できません）
+   - Organization の Settings > Actions > General > Workflow permissions
+   - "Allow GitHub Actions to create and approve pull requests" にチェックを入れて Save
+
+2. **リポジトリの設定**
+   - リポジトリの Settings > Actions > General > Workflow permissions
+   - "Allow GitHub Actions to create and approve pull requests" にチェックを入れて Save
 
 これで、エピソードファイルがプッシュされると自動的に音声メタデータを取得し、更新PRが作成されます。
+
+注意: `GITHUB_TOKEN` で作成されたPRやプッシュは、他のワークフローを起動しません。自動更新PRにはチェックが付かないため、差分（`audio_length` / `audio_type` / `audio_duration`）を確認してマージしてください。マージ後のプッシュでワークフローが再度実行され、メタデータが検証されます。
 
 ### ワークフローの選択
 
