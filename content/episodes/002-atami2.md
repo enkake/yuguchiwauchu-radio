@@ -3,7 +3,7 @@ title: "第2回: 温泉マニアのルーティンワーク — 掛け湯の美�
 date: 2026-12-13T17:00:00+09:00
 draft: false
 audio: "https://yuguchiwauchu-radio.s3.ap-northeast-1.amazonaws.com/002.atami2.mp3"
-thumbnail: "/images/episodes/default.jpg"
+thumbnail: "/images/episodes/002-atami2.jpg"
 description: "掛け湯の美学とは？ 温泉マニアは、浴室の扉を開けてから湯に浸かるまでの間に、何を見て、どう動いているのでしょうか。"
 subtitle: "掛け湯かシャワーか、扉の開け方、半身浴、そして湯口の嗅ぎ方まで"
 keywords: "温泉,掛け湯,湯口,湯巡り,熱海,ポッドキャスト"
