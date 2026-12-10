@@ -59,9 +59,11 @@
     <itunes:block>{{ . }}</itunes:block>
     {{- end }}
     
-    {{- $episodeCounter := 0 -}}
+    {{- /* Pages are listed newest first, so count down to number the oldest episode 1.
+           An explicit `episode` in the front matter takes precedence. */ -}}
+    {{- $episodeCounter := add (len $pages) 1 -}}
     {{- range $pages }}
-    {{- $episodeCounter = add $episodeCounter 1 -}}
+    {{- $episodeCounter = sub $episodeCounter 1 -}}
     <item>
       <title>{{ .Title }}</title>
       <link>{{ .Permalink }}</link>
@@ -109,7 +111,7 @@
       <itunes:image href="{{ $.Site.BaseURL }}{{ $.Site.Params.defaultThumbnail | strings.TrimPrefix "/" }}" />
       {{- end }}
       <itunes:duration>{{ .Params.audio_duration | default "00:00:00" }}</itunes:duration>
-      <itunes:episode>{{ $episodeCounter }}</itunes:episode>
+      <itunes:episode>{{ .Params.episode | default $episodeCounter }}</itunes:episode>
       {{- with .Params.season }}
       <itunes:season>{{ . }}</itunes:season>
       {{- end }}
