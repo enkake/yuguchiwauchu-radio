@@ -3,7 +3,7 @@ title: "第4回: 温泉の評価 — 「湯シュラン」の登場で考える�
 date: 2026-12-27T17:00:00+09:00
 draft: false
 audio: "https://yuguchiwauchu-radio.s3.ap-northeast-1.amazonaws.com/004.atami4.mp3"
-thumbnail: "/images/episodes/default.jpg"
+thumbnail: "/images/episodes/004-atami4.jpg"
 description: "「湯シュラン」の出現により、いま温泉業界で物議を醸している \"温泉を評価すること\"。"
 subtitle: "星の数は、温泉の何を伝えてくれるのか。3人それぞれの立場から語ります"
 keywords: "温泉,温泉の評価,湯シュラン,熱海,ポッドキャスト"
