@@ -3,7 +3,7 @@ title: "第3回: 温泉マニアの裏技テクニック — 数々の入浴体�
 date: 2026-12-22T17:00:00+09:00
 draft: false
 audio: "https://yuguchiwauchu-radio.s3.ap-northeast-1.amazonaws.com/003.atami3.mp3"
-thumbnail: "/images/episodes/default.jpg"
+thumbnail: "/images/episodes/003-atami3.jpg"
 description: "さまざまな入浴体験を重ねるなかで編み出された、温泉を楽しむための裏技の数々。"
 subtitle: "原状復帰の美学、体の乾かし方、髪のケア、湯巡りの「セットリスト」"
 keywords: "温泉,湯巡り,セットリスト,美肌の湯,熱海,ポッドキャスト"
