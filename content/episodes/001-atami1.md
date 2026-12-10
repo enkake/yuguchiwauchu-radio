@@ -3,7 +3,7 @@ title: "第1回: 温泉の作法とマナー — 温泉を最大限に楽しむ�
 date: 2026-12-11T08:00:00+09:00
 draft: false
 audio: "https://yuguchiwauchu-radio.s3.ap-northeast-1.amazonaws.com/001.atami1.mp3"
-thumbnail: "/images/episodes/default.jpg"
+thumbnail: "/images/episodes/001-atami1.jpg"
 description: "温泉を最大限に楽しむために、私たちはどう温泉に向き合うべきなのでしょうか。"
 subtitle: "挨拶、湯波を立てない入り方、そして「もらい湯精神」。温泉との向き合い方を語ります"
 keywords: "温泉,温泉マナー,もらい湯精神,熱海,ポッドキャスト"
