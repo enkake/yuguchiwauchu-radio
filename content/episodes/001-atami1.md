@@ -13,12 +13,12 @@ contributors:
   - name: "湯野カラン"
   - name: "井出辰之助"
 episode: 1
-audio_length: 7653604
-audio_type: "audio/mpeg"
-audio_duration: "00:12:20"
 noindex: true
 sitemap:
   disable: true
+audio_length: 7653604
+audio_type: "audio/mpeg"
+audio_duration: "00:12:20"
 ---
 
 FUJI&SUNの温泉トークショー以来の再会を果たした3人の温泉オタク。
