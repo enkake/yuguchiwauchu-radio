@@ -70,7 +70,12 @@
       <pubDate>{{ .Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" | safeHTML }}</pubDate>
       {{ with .Site.Params.author }}<author>{{ . }}</author>{{ end }}
       <guid isPermaLink="true">{{ .Permalink }}</guid>
-      <description>{{ printf "<![CDATA[%s]]>" .Summary | safeHTML }}</description>
+      {{- /* Use the full show notes as the episode description so podcast apps
+             show the same text as the episode page (Apple Podcasts allows up to
+             4000 characters). Fall back to the summary when the notes are longer. */ -}}
+      {{- $description := .Content -}}
+      {{- if gt (strings.RuneCount $description) 4000 }}{{ $description = .Summary }}{{ end }}
+      <description>{{ printf "<![CDATA[%s]]>" $description | safeHTML }}</description>
       <content:encoded>{{ printf "<![CDATA[%s]]>" .Content | safeHTML }}</content:encoded>
       
       {{/* Contributors */}}
@@ -101,7 +106,7 @@
       {{- with .Params.subtitle }}
       <itunes:subtitle>{{ . }}</itunes:subtitle>
       {{- end }}
-      <itunes:summary>{{ printf "<![CDATA[%s]]>" .Summary | safeHTML }}</itunes:summary>
+      <itunes:summary>{{ printf "<![CDATA[%s]]>" $description | safeHTML }}</itunes:summary>
       {{- with .Params.keywords }}
       <itunes:keywords>{{ . }}</itunes:keywords>
       {{- end }}
